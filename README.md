@@ -14,8 +14,8 @@ Show [AVDEB](https://avdeb.com/developers/#sanity) products in your Sanity conte
 
 ## Requirements
 
-- Sanity Studio 5 or 6
-- Any JavaScript front end (Node 20.19+, edge runtimes, Deno, Bun or the browser). The React components need React 19.
+- Sanity Studio 6 (6.27 or later) or 7
+- Any JavaScript front end (Node 22.12+, edge runtimes, Deno, Bun or the browser). The React components need React 19.
 
 ## Installation
 
